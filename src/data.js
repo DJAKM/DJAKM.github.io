@@ -89,14 +89,14 @@ export const FEATURED = {
 
 export const PROJECTS = [
   {
+    name: "Django Blog Platform", year: "2026",
+    body: "My first self-driven backend project, built while learning Python/Django — a multi-user blog CMS with an authenticated admin dashboard, full CRUD for posts and categories, role-gated user management, session-based auth, and global search. Deployed end-to-end on PythonAnywhere.",
+    tags: ["Python", "Django", "SQLite", "Bootstrap"],
+  },
+  {
     name: "Instagram Clone", year: "2024",
     body: "A fully responsive social app with Firebase Auth, real-time photo uploads, instant likes and comments, and Firestore-powered live data sync across devices.",
     tags: ["React", "Chakra UI", "Firebase", "Firestore"],
-  },
-  {
-    name: "Realtime Chat App", year: "2024",
-    body: "Individual and group messaging with instant delivery over Socket.io, REST-based auth, and MongoDB-backed chat history — responsive across all devices.",
-    tags: ["React", "Node.js", "Socket.io", "MongoDB"],
   },
 ]
 

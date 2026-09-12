@@ -1,2 +1,5 @@
 node_modules
 dist
+resume/*.aux
+resume/*.log
+resume/*.out

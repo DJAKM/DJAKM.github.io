@@ -112,7 +112,7 @@ function About() {
         <div className="space-y-4 text-muted [&_strong]:font-medium [&_strong]:text-ink">
           <p>I'm an Electronics &amp; Communication graduate from <strong>IIIT Bhagalpur (2025)</strong> who found home in full stack engineering. I joined Makunai Global as an intern in January 2025 and was promoted to SDE-1 within six months.</p>
           <p>My biggest professional milestone so far: designing <strong>UniversityLane.io end-to-end</strong> — every screen, flow, and interaction, from the destinations mega-menu covering 20+ countries to the multi-step budget calculator that helps students plan their entire study-abroad cost.</p>
-          <p>Beyond work, I build products end to end — most recently Paathya, a multi-tenant school-management SaaS with a Django REST API, PostgreSQL and a Next.js front end — and keep my problem-solving sharp with daily DSA practice.</p>
+          <p>Beyond work, I build products end to end — most recently Paathya, a multi-tenant school-management SaaS with a Django REST API, PostgreSQL and a Next.js UI — and keep my problem-solving sharp with daily DSA practice.</p>
           <blockquote className="rounded-r-xl border-l-[3px] border-accent bg-accent/8 px-5 py-4 italic text-ink">
             "Design is not just what it looks like — I care about how it loads, how it flows, and how it feels on every screen."
           </blockquote>

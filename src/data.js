@@ -90,7 +90,7 @@ export const FEATURED = {
 export const PROJECTS = [
   {
     name: "Django Blog Platform", year: "2026",
-    body: "My first self-driven backend project, built while learning Python/Django — a multi-user blog CMS with an authenticated admin dashboard, full CRUD for posts and categories, role-gated user management, session-based auth, and global search. Deployed end-to-end on PythonAnywhere.",
+    body: "My first self-driven backend project, built while learning Python/Django — a multi-user blog CMS with an authenticated admin dashboard, full CRUD for posts and categories, role-gated user management, session-based auth, and global search.",
     tags: ["Python", "Django", "SQLite", "Bootstrap"],
   },
   {
@@ -109,7 +109,7 @@ export const AI_PROJECTS = [
   {
     name: "pylearn", year: "2026", live: "https://pylearn-hazel.vercel.app",
     body: "An interactive learning platform — 230+ practice exercises that run Python in the browser via Pyodide, with hints, solutions, and a note-taking system.",
-    tags: ["Next.js", "Pyodide", "WebAssembly", "SQLite", "shadcn/ui"],
+    tags: ["Next.js", "Pyodide", "WebAssembly", "PostgreSQL", "shadcn/ui"],
   },
 ]
 

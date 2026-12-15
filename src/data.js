@@ -107,7 +107,7 @@ export const AI_PROJECTS = [
     tags: ["Next.js 16", "TypeScript", "Prisma", "PostgreSQL", "NextAuth", "Django REST"],
   },
   {
-    name: "pylearn", year: "2026",
+    name: "pylearn", year: "2026", live: "https://pylearn-hazel.vercel.app",
     body: "An interactive learning platform — 230+ practice exercises that run Python in the browser via Pyodide, with hints, solutions, and a note-taking system.",
     tags: ["Next.js", "Pyodide", "WebAssembly", "SQLite", "shadcn/ui"],
   },

@@ -181,6 +181,7 @@ function ProjectCard({ p }) {
         <span className="font-mono text-xs text-faint">{p.year}</span>
       </div>
       <p className="mb-4 flex-1 text-sm text-muted">{p.body}</p>
+      {p.live && <a href={p.live} target="_blank" rel="noopener" style={{ alignSelf: "flex-start" }} className="mb-4 font-mono text-xs text-atext hover:underline">Live site ↗</a>}
       <Tags items={p.tags} />
     </motion.div>
   )

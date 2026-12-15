@@ -94,7 +94,7 @@ export const PROJECTS = [
     tags: ["Python", "Django", "SQLite", "Bootstrap"],
   },
   {
-    name: "Instagram Clone", year: "2024",
+    name: "Instagram Clone", year: "2024", live: "https://instagram-clone-new-nhkf.vercel.app",
     body: "A fully responsive social app with Firebase Auth, real-time photo uploads, instant likes and comments, and Firestore-powered live data sync across devices.",
     tags: ["React", "Chakra UI", "Firebase", "Firestore"],
   },
@@ -102,7 +102,7 @@ export const PROJECTS = [
 
 export const AI_PROJECTS = [
   {
-    name: "Paathya", year: "2026",
+    name: "Paathya", year: "2026", live: "https://paathya.vercel.app",
     body: "Multi-tenant SaaS school management platform — student & teacher management, attendance, fees, exams, timetables, messaging, and a parent portal, with strict per-school data isolation.",
     tags: ["Next.js 16", "TypeScript", "Prisma", "PostgreSQL", "NextAuth", "Django REST"],
   },

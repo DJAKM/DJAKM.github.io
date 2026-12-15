@@ -1,10 +1,8 @@
 %-------------------------
-% Resume in LaTeX — Aditya Kumar Mishra
+% Resume in LaTeX - Aditya Kumar Mishra
 % Based on Jake Gutierrez's template (ATS-friendly)
 %-------------------------
-
 \documentclass[letterpaper,11pt]{article}
-
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -17,38 +15,23 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \input{glyphtounicode}
-
 \pagestyle{fancy}
 \fancyhf{}
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
-
 \addtolength{\oddsidemargin}{-0.6in}
 \addtolength{\evensidemargin}{-0.6in}
 \addtolength{\textwidth}{1.2in}
 \addtolength{\topmargin}{-0.5in}
 \addtolength{\textheight}{1.0in}
-
 \urlstyle{same}
 \raggedbottom
 \raggedright
 \setlength{\tabcolsep}{0in}
-
-% Section formatting
-\titleformat{\section}{
-  \vspace{2pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
-
-% Ensure PDF is machine readable (ATS)
+\titleformat{\section}{\vspace{2pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 \pdfgentounicode=1
-
-%-------------------------
-% Custom commands
-\newcommand{\resumeItem}[1]{
-  \item\small{{#1 \vspace{1pt}}}
-}
-
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{1pt}}}}
 \newcommand{\resumeSubheading}[4]{
   \vspace{-2pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
@@ -56,97 +39,75 @@
       \textit{\small#3} & \textit{\small #4} \\
     \end{tabular*}\vspace{-4pt}
 }
-
 \newcommand{\resumeProjectHeading}[2]{
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       \small#1 & #2 \\
     \end{tabular*}\vspace{-4pt}
 }
-
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
-
-%-------------------------------------------
 \begin{document}
-
-%----------HEADER----------
 \begin{center}
     \vspace{4pt}
     \textbf{\Huge \scshape Aditya Kumar Mishra} \\ \vspace{3pt}
+    \small Full Stack Developer (SDE-1) $|$ India (IST) $|$ Open to remote \\ \vspace{1pt}
     \small +91 9454222828 $|$ \href{mailto:adityakmishradeos@gmail.com}{adityakmishradeos@gmail.com} $|$
     \href{https://www.linkedin.com/in/aditya-mishra-5067b6237/}{LinkedIn} $|$
     \href{https://github.com/djakm}{github.com/djakm} $|$
     \href{https://djakm.github.io}{djakm.github.io}
 \end{center}
 
-%-----------EXPERIENCE-----------
+\section{Summary}
+\small{Full stack developer (SDE-1) working across Next.js, TypeScript, Django REST Framework and PostgreSQL, with 2 years shipping a production B2B platform. Built and deployed a multi-tenant SaaS end to end, from database schema and API to UI and CI.}
+
 \section{Experience}
   \resumeSubHeadingListStart
-
-    \resumeSubheading
-      {Frontend Developer}{July 2025 -- Present}
-      {Makunai Global}{On-site}
+    \resumeSubheading{SDE-1}{July 2025 -- Present}{Makunai Global}{On-site}
       \resumeItemListStart
-        \resumeItem{Sole frontend engineer for \href{https://universitylane.io}{\textbf{UniversityLane}} (universitylane.io), a live two-sided B2B study-abroad platform connecting partner agencies with 800+ universities; own the entire frontend from architecture to production}
-        \resumeItem{Designed and built role-based access control serving \textbf{11 distinct roles} across two tenant types (Partner and internal operations), with permission-scoped dashboards and data views per role}
-        \resumeItem{Built a multi-stage application tracking system giving \textbf{150+ partner agencies} real-time visibility across the full application lifecycle (QA review $\rightarrow$ institution submission $\rightarrow$ interview scheduling $\rightarrow$ decision); \textbf{500+ applications} processed through the portal in the first season}
-        \resumeItem{Developed 11 role-specific dashboards on a shared, prop-driven component library (data tables, filters, search, pagination), eliminating duplicate UI code across both sides of the platform}
-        \resumeItem{Implemented production SEO with the Next.js Metadata API, sitemap, and structured metadata for the public-facing site}
+        \resumeItem{Sole engineer on the web application of \href{https://universitylane.io}{\textbf{UniversityLane}}, a live two-sided B2B study-abroad platform connecting partner agencies with \textbf{800+ universities}; own it from architecture to production, integrating the platform's REST APIs}
+        \resumeItem{Designed and built role-based access control for \textbf{11 roles} across two tenant types (partner agencies and internal operations), with permission-scoped dashboards and data views per role}
+        \resumeItem{Built a multi-stage application tracking system giving \textbf{150+ partner agencies} real-time visibility from QA review to institution decision; \textbf{500+ applications} processed in the first season}
+        \resumeItem{Built 11 role-specific dashboards on a shared, prop-driven component library (data tables, filters, search, pagination), removing duplicate UI code across both sides of the platform}
       \resumeItemListEnd
-
-    \resumeSubheading
-      {Frontend Intern}{January 2025 -- June 2025}
-      {Makunai Global}{Remote}
+    \resumeSubheading{SDE Intern}{January 2025 -- June 2025}{Makunai Global}{Remote}
       \resumeItemListStart
-        \resumeItem{Built responsive UI components and integrated REST APIs for UniversityLane's student and university data flows using Next.js, Redux, and Tailwind CSS; promoted to full-time based on delivery}
+        \resumeItem{Built responsive UI components and integrated REST APIs for student and university data flows (Next.js, Redux, Tailwind CSS); converted to full-time on delivery}
       \resumeItemListEnd
-
   \resumeSubHeadingListEnd
 
-%-----------PROJECTS-----------
 \section{Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{Django Blog Platform} $|$ \emph{Python, Django, SQLite, Bootstrap} $|$ \href{https://djakm.pythonanywhere.com/}{Live} $|$ \href{https://github.com/djakm/django-blog}{Code}}{Aug 2026 -- Sep 2026}
+          {\textbf{Paathya -- Multi-tenant School Management SaaS} $|$ \emph{Next.js, Django REST, PostgreSQL} $|$ \href{https://paathya.vercel.app}{Live}}{Mar 2026 -- Present}
           \resumeItemListStart
-            \resumeItem{First self-driven backend project: built and deployed a multi-user Django blog CMS end-to-end, with an authenticated admin dashboard (full CRUD for posts/categories, role-gated user management), session-based auth, and global search}
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{Instagram Clone} $|$ \emph{React, Chakra UI, Firebase} $|$ \href{http://instagram-clone-new-nhkf.vercel.app/}{Live} $|$ \href{https://github.com/djakm/instagram-clone-new}{Code}}{2024}
-          \resumeItemListStart
-            \resumeItem{Built a responsive social app with Firebase Auth and Firestore real-time sync for posts, likes, and comments; handled auth-state persistence and optimistic UI updates for instant interactions}
+        \resumeItem{Designed, built and deployed a multi-tenant school-management SaaS for Indian schools with separate admin, teacher and parent portals: attendance, fees, exams, timetables, payroll, notices and an LMS}
+        \resumeItem{Enforced tenant isolation in the API: JWT access tokens carry tenant and role claims, and a queryset mixin scopes every read and write to the caller's tenant across 9 Django apps; \textbf{6-role RBAC} with per-endpoint permission classes}
+        \resumeItem{Modelled the domain in PostgreSQL (\textbf{43 tables}), then moved schema ownership from Prisma to Django migrations without changing production tables}
+        \resumeItem{Migrating the backend domain by domain from Next.js server actions to a Django REST API (students, attendance, teachers shipped so far) behind a documented OpenAPI/Swagger contract}
+        \resumeItem{Set up GitHub Actions CI running \textbf{50 API tests} against a real PostgreSQL 16 service, plus an on-demand workflow that generates and commits migrations}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
-%-----------TECHNICAL SKILLS-----------
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: JavaScript, TypeScript, HTML5, CSS3} \\
-     \textbf{Frontend}{: React.js, Next.js (App Router, SSR, Middleware), Redux, Context API, Framer Motion} \\
-     \textbf{Styling \& UI}{: Tailwind CSS, shadcn/ui, Chakra UI} \\
-     \textbf{Backend \& Data}{: Node.js, Express.js, REST APIs, MongoDB, Firebase/Firestore, Socket.io, Python, Django} \\
-     \textbf{Tools}{: Git, GitHub, Postman, Lighthouse, Vercel}
+     \textbf{Languages}{: TypeScript, JavaScript, Python, SQL, HTML5, CSS3} \\
+     \textbf{Frontend}{: React, Next.js (App Router, SSR, Middleware), Redux, Tailwind CSS, shadcn/ui, Framer Motion} \\
+     \textbf{Backend}{: Django, Django REST Framework, Node.js, Express.js, REST APIs, JWT, NextAuth} \\
+     \textbf{Data}{: PostgreSQL, Prisma, MongoDB, Firebase/Firestore} \\
+     \textbf{Infra \& Tools}{: GitHub Actions, Docker, Vercel, Railway, Pusher, Git, Postman, Lighthouse}
     }}
  \end{itemize}
 
-%-----------EDUCATION-----------
 \section{Education}
   \resumeSubHeadingListStart
-    \resumeSubheading
-      {Indian Institute of Information Technology, Bhagalpur}{2021 -- 2025}
-      {B.Tech, Electronics and Communication Engineering — CGPA: 8.00}{}
+    \resumeSubheading{Indian Institute of Information Technology, Bhagalpur}{2021 -- 2025}
+      {B.Tech, Electronics and Communication Engineering --- CGPA: 8.00}{}
+      \resumeItemListStart
+        \resumeItem{400+ DSA problems solved (LeetCode, GeeksforGeeks, Coding Ninjas); peak LeetCode contest rating 1613}
+      \resumeItemListEnd
   \resumeSubHeadingListEnd
-
-%-----------ACHIEVEMENTS-----------
-\section{Achievements}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{Competitive Programming}{: 400+ DSA problems solved across LeetCode, GeeksforGeeks, and Coding Ninjas; peak LeetCode contest rating of 1613}
-    }}
- \end{itemize}
-
 \end{document}

@@ -72,7 +72,7 @@ function Hero() {
           I build <span className="text-ink"><Typed /></span>
         </p>
         <p className="mt-6 max-w-[580px] text-muted">
-          Frontend Developer at <strong className="font-medium text-ink">Makunai Global</strong>, where I designed and built{" "}
+          Full Stack Developer (SDE-1) at <strong className="font-medium text-ink">Makunai Global</strong>, where I designed and built{" "}
           <strong className="font-medium text-ink">UniversityLane.io</strong> — a study-abroad platform serving 1,000+ partners —
           from the first wireframe to production.
         </p>
@@ -107,12 +107,12 @@ const Marquee = () => (
 
 function About() {
   return (
-    <Section id="about" num="01" label="About" title="A frontend developer who owns the whole picture" variant="left">
+    <Section id="about" num="01" label="About" title="A full stack developer who owns the whole picture" variant="left">
       <div className="grid items-start gap-12 md:grid-cols-[1.4fr_1fr]">
         <div className="space-y-4 text-muted [&_strong]:font-medium [&_strong]:text-ink">
-          <p>I'm an Electronics &amp; Communication graduate from <strong>IIIT Bhagalpur (2025)</strong> who found home in frontend engineering. I joined Makunai Global as an intern in January 2025 and was promoted to a full-time Frontend Developer within six months.</p>
+          <p>I'm an Electronics &amp; Communication graduate from <strong>IIIT Bhagalpur (2025)</strong> who found home in full stack engineering. I joined Makunai Global as an intern in January 2025 and was promoted to SDE-1 within six months.</p>
           <p>My biggest professional milestone so far: designing <strong>UniversityLane.io end-to-end</strong> — every screen, flow, and interaction, from the destinations mega-menu covering 20+ countries to the multi-step budget calculator that helps students plan their entire study-abroad cost.</p>
-          <p>Beyond work, I keep my problem-solving sharp with daily DSA practice.</p>
+          <p>Beyond work, I build products end to end — most recently Paathya, a multi-tenant school-management SaaS with a Django REST API, PostgreSQL and a Next.js front end — and keep my problem-solving sharp with daily DSA practice.</p>
           <blockquote className="rounded-r-xl border-l-[3px] border-accent bg-accent/8 px-5 py-4 italic text-ink">
             "Design is not just what it looks like — I care about how it loads, how it flows, and how it feels on every screen."
           </blockquote>
@@ -246,7 +246,7 @@ function Dsa() {
           <p className="text-sm text-muted">
             Consistent competitive programming across LeetCode, GeeksforGeeks, and Coding Ninjas.
             Strong grounding in arrays, strings, trees, graphs, and dynamic programming — the fundamentals
-            that make frontend code fast, not just pretty.
+            that make code fast, not just pretty.
           </p>
         </div>
         <motion.div variants={staggerParent} initial="hidden" whileInView="show" viewport={{ once: true }} className="grid grid-cols-2 gap-4">
@@ -285,7 +285,7 @@ function Contact() {
   return (
     <Section id="contact" num="07" label="Contact" title="Let's build something together" center variant="scale">
       <div className="mx-auto max-w-[640px]">
-        <p className="mb-8 text-muted">Whether it's a role, a freelance project, or just a chat about frontend — my inbox is always open. I usually reply within a day.</p>
+        <p className="mb-8 text-muted">Whether it's a role, a freelance project, or just a chat about building for the web — my inbox is always open. I usually reply within a day.</p>
         <div className="flex flex-wrap justify-center gap-4">
           <a href={`mailto:${LINKS.email}`} className="rounded-xl bg-accent px-7 py-3 font-semibold text-on-accent shadow-lg shadow-accent/30 transition hover:-translate-y-0.5">Say hello</a>
           <a href={LINKS.resume} download className="rounded-xl border border-line px-7 py-3 font-semibold transition hover:-translate-y-0.5 hover:border-accent hover:text-atext">Download Résumé ↓</a>

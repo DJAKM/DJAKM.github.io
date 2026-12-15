@@ -10,13 +10,13 @@ export const TYPED_WORDS = [
   "responsive UIs.",
   "study-abroad platforms.",
   "realtime experiences.",
-  "pixel-perfect components.",
+  "full stack SaaS products.",
   "fast web apps.",
 ]
 
 export const MARQUEE = [
   "React.js", "Next.js", "TypeScript", "JavaScript ES6+", "Tailwind CSS", "shadcn/ui",
-  "Redux", "Node.js", "Express.js", "MongoDB", "Firebase", "Socket.io", "REST APIs", "Git", "Chakra UI",
+  "Redux", "Node.js", "Express.js", "Python", "Django REST", "PostgreSQL", "MongoDB", "Firebase", "Socket.io", "REST APIs", "Git", "Chakra UI",
 ]
 
 export const STATS = [
@@ -27,15 +27,15 @@ export const STATS = [
 ]
 
 export const SERVICES = [
-  { title: "Frontend Engineering", body: "Production React & Next.js applications — component architecture, routing, rendering strategy, and performance-minded code that ships." },
+  { title: "Full Stack Engineering", body: "Production web apps from database to UI — Next.js and React on the front, Django REST and PostgreSQL behind them, with performance-minded code that ships." },
   { title: "UI Implementation & Design", body: "From blank Figma frame to polished screen. I designed UniversityLane's entire interface myself — layout, hierarchy, motion, and responsive behavior." },
-  { title: "API Integration & State", body: "REST API integration with clean Redux state flows, realtime features over Socket.io, and data layers backed by MongoDB and Firebase." },
+  { title: "APIs & Data", body: "Django REST APIs with JWT auth, role-based access and per-tenant data isolation, PostgreSQL schemas and migrations, and clean Redux state flows on the client." },
 ]
 
 export const JOBS = [
   {
     when: "July 2025 — Present",
-    title: "Frontend Developer",
+    title: "SDE-1",
     badge: "CURRENT",
     org: "Makunai Global · Noida, On-site",
     link: ["https://universitylane.io", "universitylane.io ↗"],
@@ -48,7 +48,7 @@ export const JOBS = [
   },
   {
     when: "January 2025 — June 2025",
-    title: "Frontend Intern",
+    title: "SDE Intern",
     badge: "PROMOTED IN 6 MONTHS",
     org: "Makunai Global · Remote",
     points: [
@@ -62,7 +62,7 @@ export const JOBS = [
 export const FEATURED = {
   name: "UniversityLane.io",
   url: "https://universitylane.io",
-  role: "Sole UI/UX designer & frontend developer",
+  role: "Sole UI/UX designer & developer",
   problem:
     "Makunai needed a B2B platform where study-abroad partners could discover universities, check student eligibility, and manage applications across 20+ countries — starting from a blank canvas, with no existing product to build on.",
   approach:

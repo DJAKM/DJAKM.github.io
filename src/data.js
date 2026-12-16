@@ -16,12 +16,12 @@ export const TYPED_WORDS = [
 
 export const MARQUEE = [
   "React.js", "Next.js", "TypeScript", "JavaScript ES6+", "Tailwind CSS", "shadcn/ui",
-  "Redux", "Node.js", "Express.js", "Python", "Django REST", "PostgreSQL", "MongoDB", "Firebase", "Socket.io", "REST APIs", "Git", "Chakra UI",
+  "Redux", "Node.js", "Express.js", "Python", "Django REST", "PostgreSQL", "MongoDB", "Firebase", "Socket.io", "REST APIs", "Prisma", "Docker", "GitHub Actions", "Git", "Claude Code", "Chakra UI",
 ]
 
 export const STATS = [
   { to: 18, suffix: "+", label: "Months at Makunai Global" },
-  { to: 1000, suffix: "+", label: "Partners on UniversityLane" },
+  { to: 150, suffix: "+", label: "Partner agencies on UniversityLane" },
   { to: 400, suffix: "+", label: "DSA problems solved" },
   { to: 1613, suffix: "", label: "Peak LeetCode rating" },
 ]
@@ -40,7 +40,7 @@ export const JOBS = [
     org: "Makunai Global · Noida, On-site",
     link: ["https://universitylane.io", "universitylane.io ↗"],
     points: [
-      "Designed and developed UniversityLane.io end-to-end — the company's flagship study-abroad platform serving 1,000+ certified partners and 5,000+ processed applications",
+      "Designed and developed UniversityLane.io end-to-end — the company's flagship B2B study-abroad platform connecting 150+ partner agencies with 800+ universities; 500+ applications processed in the first intake season",
       "Owned complete UI/UX from concept to production: destinations navigation for 20+ countries, university & program discovery, carousels, and partner onboarding flows",
       "Built a multi-step budget calculator covering tuition, accommodation, travel, and visa costs",
       "Implemented fully responsive layouts with Tailwind CSS + shadcn/ui and Redux-backed REST API integration",
@@ -68,13 +68,13 @@ export const FEATURED = {
   approach:
     "I owned the interface end-to-end: information architecture, visual design, and the full React/Next.js implementation. The hardest pieces were a destinations system spanning 20+ countries without overwhelming the user, and a multi-step budget calculator that turns tuition, accommodation, travel, and visa costs into a single clear number.",
   impact:
-    "The platform now serves 1,000+ certified partners and has processed 5,000+ applications — the company's flagship product and primary partner-facing surface.",
+    "The platform now connects 150+ partner agencies with 800+ universities and processed 500+ applications in its first intake season — the company's flagship product and primary partner-facing surface.",
   blurb: "A full study-abroad & MBBS-abroad platform I designed from the very first screen to production — every layout, interaction, and responsive breakpoint.",
   metrics: [
-    ["1,000+", "certified partners"],
-    ["5,000+", "applications processed"],
+    ["150+", "partner agencies"],
+    ["500+", "applications, first season"],
     ["20+", "study destinations"],
-    ["300+", "universities listed"],
+    ["800+", "universities listed"],
   ],
   features: [
     "University & program discovery cards with rankings and fees",
@@ -89,6 +89,16 @@ export const FEATURED = {
 
 export const PROJECTS = [
   {
+    name: "Paathya", year: "2026", live: "https://paathya.vercel.app",
+    body: "Multi-tenant SaaS school management platform — student & teacher management, attendance, fees, exams, timetables, messaging, and a parent portal, with strict per-school data isolation.",
+    tags: ["Next.js 16", "TypeScript", "Prisma", "PostgreSQL", "NextAuth", "Django REST", "Claude Code"],
+  },
+  {
+    name: "pylearn", year: "2026", live: "https://pylearn-hazel.vercel.app",
+    body: "An interactive learning platform — 230+ practice exercises that run Python in the browser via Pyodide, with hints, solutions, and a note-taking system.",
+    tags: ["Next.js", "Pyodide", "WebAssembly", "PostgreSQL", "shadcn/ui", "Claude Code"],
+  },
+  {
     name: "Django Blog Platform", year: "2026",
     body: "My first self-driven backend project, built while learning Python/Django — a multi-user blog CMS with an authenticated admin dashboard, full CRUD for posts and categories, role-gated user management, session-based auth, and global search.",
     tags: ["Python", "Django", "SQLite", "Bootstrap"],
@@ -100,18 +110,7 @@ export const PROJECTS = [
   },
 ]
 
-export const AI_PROJECTS = [
-  {
-    name: "Paathya", year: "2026", live: "https://paathya.vercel.app",
-    body: "Multi-tenant SaaS school management platform — student & teacher management, attendance, fees, exams, timetables, messaging, and a parent portal, with strict per-school data isolation.",
-    tags: ["Next.js 16", "TypeScript", "Prisma", "PostgreSQL", "NextAuth", "Django REST"],
-  },
-  {
-    name: "pylearn", year: "2026", live: "https://pylearn-hazel.vercel.app",
-    body: "An interactive learning platform — 230+ practice exercises that run Python in the browser via Pyodide, with hints, solutions, and a note-taking system.",
-    tags: ["Next.js", "Pyodide", "WebAssembly", "PostgreSQL", "shadcn/ui"],
-  },
-]
+export const AI_PROJECTS = []
 
 export const DSA_STATS = [
   { to: 400, suffix: "+", label: "Problems solved" },

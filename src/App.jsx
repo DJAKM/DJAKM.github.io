@@ -2,7 +2,7 @@ import { motion, useScroll, useSpring, MotionConfig } from "framer-motion"
 import { useEffect, useState } from "react"
 import { ThemeProvider, ThemePicker } from "./theme.jsx"
 import { Section, Counter, Typed, Tags, Stat, Spotlight, Particles, Cursor, useSpot, useParallax, staggerParent, staggerChild } from "./bits.jsx"
-import { NAV, MARQUEE, STATS, SERVICES, JOBS, FEATURED, PROJECTS, AI_PROJECTS, DSA_STATS, EDUCATION, LINKS } from "./data.js"
+import { NAV, MARQUEE, STATS, SERVICES, JOBS, FEATURED, PROJECTS, DSA_STATS, EDUCATION, LINKS } from "./data.js"
 
 const card = "rounded-2xl border border-line bg-card transition duration-300 hover:-translate-y-1"
 
@@ -73,7 +73,7 @@ function Hero() {
         </p>
         <p className="mt-6 max-w-[580px] text-muted">
           Full Stack Developer (SDE-1) at <strong className="font-medium text-ink">Makunai Global</strong>, where I designed and built{" "}
-          <strong className="font-medium text-ink">UniversityLane.io</strong> — a study-abroad platform serving 1,000+ partners —
+          <strong className="font-medium text-ink">UniversityLane.io</strong> — a B2B study-abroad platform connecting 150+ partner agencies with 800+ universities —
           from the first wireframe to production.
         </p>
         <div className="mt-9 flex flex-wrap gap-4">
@@ -220,18 +220,6 @@ function Work() {
       </div>
       <motion.div variants={staggerParent} initial="hidden" whileInView="show" viewport={{ once: true }} className="grid gap-6 md:grid-cols-2">
         {PROJECTS.map(p => <ProjectCard key={p.name} p={p} />)}
-      </motion.div>
-
-      <div className="mb-2 mt-12 flex flex-wrap items-baseline gap-4">
-        <h3 className="text-xl font-semibold">AI-Assisted Builds</h3>
-        <span className="rounded-full border border-violet-500/35 bg-violet-500/12 px-3 py-0.5 font-mono text-[0.68rem] tracking-wider text-violet-400">BUILT WITH AI PAIR-PROGRAMMING</span>
-      </div>
-      <p className="mb-6 max-w-[680px] text-sm text-muted">
-        Larger products I've shipped by directing AI coding tools — I own the architecture, data models,
-        and product decisions; AI accelerates the implementation. Labeled honestly, because that's how I work.
-      </p>
-      <motion.div variants={staggerParent} initial="hidden" whileInView="show" viewport={{ once: true }} className="grid gap-6 md:grid-cols-2">
-        {AI_PROJECTS.map(p => <ProjectCard key={p.name} p={p} />)}
       </motion.div>
     </Section>
   )

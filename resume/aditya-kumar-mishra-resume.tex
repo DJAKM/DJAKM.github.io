@@ -61,7 +61,7 @@
 \end{center}
 
 \section{Summary}
-\small{Full stack developer (SDE-1) working across Next.js, TypeScript, Django REST Framework and PostgreSQL, with 2 years shipping a production B2B platform. Built and deployed a multi-tenant SaaS end to end, from database schema and API to UI and CI.}
+\small{Full stack developer (SDE-1) working across Next.js, TypeScript, Django REST Framework and PostgreSQL, with 2 years shipping a production B2B platform. Built a multi-tenant SaaS end to end, from schema and API to UI and CI.}
 
 \section{Experience}
   \resumeSubHeadingListStart
@@ -81,13 +81,17 @@
 \section{Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{Paathya -- Multi-tenant School Management SaaS} $|$ \emph{Next.js, Django REST, PostgreSQL} $|$ \href{https://paathya.vercel.app}{Live}}{Mar 2026 -- Present}
+          {\textbf{Paathya -- Multi-tenant School SaaS} $|$ \emph{Next.js, Django REST, PostgreSQL, Claude Code} $|$ \href{https://paathya.vercel.app}{Live}}{Mar 2026 -- Present}
           \resumeItemListStart
         \resumeItem{Designed, built and deployed a multi-tenant school-management SaaS for Indian schools with separate admin, teacher and parent portals: attendance, fees, exams, timetables, payroll, notices and an LMS}
         \resumeItem{Enforced tenant isolation in the API: JWT access tokens carry tenant and role claims, and a queryset mixin scopes every read and write to the caller's tenant across 9 Django apps; \textbf{6-role RBAC} with per-endpoint permission classes}
-        \resumeItem{Modelled the domain in PostgreSQL (\textbf{43 tables}), then moved schema ownership from Prisma to Django migrations without changing production tables}
-        \resumeItem{Migrating the backend domain by domain from Next.js server actions to a Django REST API (students, attendance, teachers shipped so far) behind a documented OpenAPI/Swagger contract}
+        \resumeItem{Modelled the domain in PostgreSQL (\textbf{43 tables}); moved schema ownership from Prisma to Django migrations}
         \resumeItem{Set up GitHub Actions CI running \textbf{50 API tests} against a real PostgreSQL 16 service, plus an on-demand workflow that generates and commits migrations}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{pylearn -- Python Learning Platform} $|$ \emph{Next.js, Pyodide, PostgreSQL, Claude Code} $|$ \href{https://pylearn-hazel.vercel.app}{Live}}{2026}
+          \resumeItemListStart
+        \resumeItem{Built a learning platform with \textbf{230+ practice exercises} that run Python in the browser via Pyodide, with hints, solutions and notes}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -98,7 +102,7 @@
      \textbf{Frontend}{: React, Next.js (App Router, SSR, Middleware), Redux, Tailwind CSS, shadcn/ui, Framer Motion} \\
      \textbf{Backend}{: Django, Django REST Framework, Node.js, Express.js, REST APIs, JWT, NextAuth} \\
      \textbf{Data}{: PostgreSQL, Prisma, MongoDB, Firebase/Firestore} \\
-     \textbf{Infra \& Tools}{: GitHub Actions, Docker, Vercel, Railway, Pusher, Git, Postman, Lighthouse}
+     \textbf{Infra \& Tools}{: GitHub Actions, Docker, Vercel, Railway, Pusher, Git, Postman, Lighthouse, Claude Code}
     }}
  \end{itemize}
 
